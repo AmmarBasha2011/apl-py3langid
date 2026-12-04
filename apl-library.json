@@ -1,0 +1,20 @@
+{
+  "name": "py3langid",
+  "package": "py3langid",
+  "version": "1.0.0",
+  "title": "مكتبة py3langid — مكتبة py3langid للغة APL للغة APL",
+  "description": "مكتبة py3langid للغة APL. كلمات عربية للغة APL تلف حزمة py3langid.",
+  "entry": "py3langid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py3langid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py3langid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py3langid"
+}
